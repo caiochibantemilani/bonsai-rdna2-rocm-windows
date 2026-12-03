@@ -1,0 +1,9 @@
+input_tokens,output_tokens,backend,ubatch,mtp_drafts,prompt_tokens_per_second,generation_tokens_per_second,total_compute_seconds
+2091,512,Vulkan,128,1,117.16,40.86,30.35
+2091,512,ROCm,128,0,121.23,37.46,30.89
+8691,512,Vulkan,128,1,85.68,42.52,113.46
+8691,512,ROCm,128,0,124.14,35.25,84.51
+17491,512,Vulkan,128,1,58.84,36.89,311.12
+17491,512,ROCm,128,0,121.40,32.73,159.69
+33392,512,Vulkan,128,1,36.58,29.64,930.07
+33392,512,ROCm,128,0,116.71,29.27,303.58
